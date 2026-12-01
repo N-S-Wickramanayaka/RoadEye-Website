@@ -52,7 +52,7 @@ nav .wrap{display:flex;align-items:center;gap:20px;padding:12px max(5vw,16px)}
 .cta{flex:none;background:var(--violet);color:#fff;text-decoration:none;font-weight:700;font-size:14px;padding:10px 16px;border-radius:12px}
 /* hero */
 .hero{background:radial-gradient(120% 90% at 80% 10%,#3a1a6e 0,var(--deep) 60%);padding-bottom:0}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:40px;align-items:center}
+.hero-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:40px;align-items:center}
 .hero h1{font-size:clamp(56px,9vw,112px);font-weight:800;letter-spacing:-.03em;line-height:.95}
 .hero .lead{font:700 clamp(20px,2.2vw,26px)/1.25 Archivo,sans-serif;margin-top:14px}
 .hero .sub{margin-top:14px}
@@ -65,7 +65,7 @@ nav .wrap{display:flex;align-items:center;gap:20px;padding:12px max(5vw,16px)}
 .stats div{background:var(--deep2);padding:22px}
 .stats b{display:block;font:800 clamp(28px,3.4vw,40px) Archivo,sans-serif;color:var(--hud);white-space:nowrap}
 .stats span{font-size:14px;color:var(--mute)}
-@media(max-width:900px){.hero .wrap{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:900px){.hero-grid{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
 /* problem */
 .num{font:800 44px Archivo,sans-serif;color:var(--violet)}
 .persona{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0;border-radius:20px;overflow:hidden;background:var(--lav2)}
@@ -175,7 +175,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   <a class="cta" href="#invest">Partner with us</a>
 </div></nav>
 
-<header class="band hero" id="top"><div class="wrap">
+<header class="band hero" id="top"><div class="wrap hero-grid">
   <div>
     <div class="tag">Smart helmet system · Innovation Nation Sri Lanka 2026</div>
     <h1>RoadEye</h1>
